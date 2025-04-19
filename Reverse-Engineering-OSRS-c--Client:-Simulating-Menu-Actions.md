@@ -2,6 +2,9 @@
 <body>
 
 <!--StartFragment--><html><head></head><body><h1>Reverse Engineering OSRS Native Client: Simulating Menu Actions with Frida</h1>
+
+https://github.com/user-attachments/assets/f692188e-f130-4755-bcd6-ad8db60740be
+
 <p>In this post, I'll walk through how I reverse engineered the native Old School RuneScape (OSRS) client to simulate in-game menu actions like "Talk-to" using Frida. It started with a string search, turned into low-level function analysis, and ended with full control over in-game interactions.</p>
 <h2>🔍 Step 1: Finding the Right Function with Ghidra</h2>
 <p>Everything began with the simple idea: search for the string "Walk here" in Ghidra. Since all menu options in OSRS like "Talk-to", "Examine", etc., are built around strings, it's a good entry point.</p>
