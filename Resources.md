@@ -17,3 +17,7 @@ https://ghidra-sre.org/
 Dynamic instrumentation to hook into an executable
 
 https://frida.re/
+
+Cheat engine to find addresses
+
+https://www.cheatengine.org/
